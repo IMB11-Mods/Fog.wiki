@@ -4,7 +4,6 @@ Fog definitions are specified per-biome or per-structure.
 `/assets/{namespace}/fog_definitions/{type}/{identifier}.json`
 - `{type}` is the type of object the fog definition should be applied to
   - `biome`
-  - `structure`
 - `{namespace}` is the namespace of the object the fog definition should be applied to
   - E.x. `minecraft`
 - `{identifier}` is the identifier of the object the fog definition should be applied to
@@ -14,7 +13,6 @@ Fog definitions can also be specified per-tag.
 `/assets/{namespace}/fog_definitions/tag/{type}/{identifier}.json`
 - `{type}` is the type of object the fog definition should be applied to
   - `biome`
-  - `structure`
 - `{namespace}` is the namespace of the object the fog definition should be applied to
   - E.x. `minecraft`
 - `{identifier}` is the identifier of the object the fog definition should be applied to
